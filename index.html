@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="quizApp">
+      <div id="header">Test on JS</div>
+      <div id="mainContiner">
+        <div id="leftSection">
+          <div id="questionHeader">Question <span id="qNum">1</span></div>
+          <div id="questionText"></div>
+          <div id="optionsContiner"></div>
+          <div id="navigationBtns">
+            <button id="prevBtn">Previous</button>
+            <button id="nextBtn">Next</button>
+            <button id="submitBtn">Submit Test</button>
+          </div>
+          <div id="legendContiner">
+            <span class="legendItem"><span class="dot current"></span> Current</span>
+            <span class="legendItem"><span class="dot notAttempted"></span> Not Attempted</span>
+            <span class="legendItem"><span class="dot answered"></span> Answered</span>
+          </div>
+        </div>
+        <div id="rightSection">
+          <div id="timerSection">
+            <div id="timerHeader">Time Left</div>
+            <div id="timerDisplay">
+              <div class="timeBox"><span id="hours">00</span><br>hours</div>
+              <div class="timeBox"><span id="minutes">42</span><br>minutes</div>
+              <div class="timeBox"><span id="seconds">39</span><br>seconds</div>
+            </div>
+          </div>
+          <div id="gridHeader">Quant</div>
+          <div id="questionGrid"></div>
+        </div>
+      </div>
+      <div id="resultSection" style="display: none;"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
